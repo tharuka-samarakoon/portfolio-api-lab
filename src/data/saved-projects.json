@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1513952098,
+    "name": "portfolio-api-lab",
+    "html_url": "https://github.com/tharuka-samarakoon/portfolio-api-lab",
+    "updated_at": "2026-12-27T15:59:08Z",
+    "language": "CSS",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "description": null
+  },
+  {
+    "id": 1281251698,
+    "name": "Ticket-Booking",
+    "html_url": "https://github.com/tharuka-samarakoon/Ticket-Booking",
+    "updated_at": "2026-12-25T10:05:06Z",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "description": null
+  },
+  {
+    "id": 1499644454,
+    "name": "pocket-eka-downloads",
+    "html_url": "https://github.com/tharuka-samarakoon/pocket-eka-downloads",
+    "updated_at": "2026-12-25T09:59:15Z",
+    "language": null,
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "description": "Pocket එක: free budgeting app for young Sri Lankans. Android & iPhone · pocketeka.vercel.app"
+  },
+  {
+    "id": 1452753827,
+    "name": "Smart_routing",
+    "html_url": "https://github.com/tharuka-samarakoon/Smart_routing",
+    "updated_at": "2026-12-14T12:10:05Z",
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "description": null
+  },
+  {
+    "id": 1412250065,
+    "name": "florax-flower-exchange",
+    "html_url": "https://github.com/tharuka-samarakoon/florax-flower-exchange",
+    "updated_at": "2026-12-14T08:57:17Z",
+    "language": "PHP",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "description": "FloraX is a digital flower exchange platform connecting growers, sellers, and buyers in Sri Lanka. Built with C++, PHP, MySQL, HTML, CSS, and JavaScript, it features flower listings, market price tracking, buy/sell orders, automated order matching, trade management, and a modern, responsive floral-themed interface."
+  },
+  {
+    "id": 1493556853,
+    "name": "Snapzy",
+    "html_url": "https://github.com/tharuka-samarakoon/Snapzy",
+    "updated_at": "2026-12-13T15:53:47Z",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "description": "AI Powered Smart Camera"
+  }
+]

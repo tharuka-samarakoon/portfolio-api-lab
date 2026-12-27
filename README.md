@@ -1,16 +1,28 @@
-# React + Vite
+# Portfolio API Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Tharuka Samarakoon · Week 1**
 
-Currently, two official plugins are available:
+Open the extracted **START.html** in Chrome or Edge. The React build is included in the ZIP. No installation is required to view it.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Projects** fetches the six most recently updated public repositories. On an error, a labelled copy of the six repositories is available while the API is unavailable. The public repository metadata was captured from GitHub on 28 December 2026.
+- **Weather** compares async/await with Promise chaining. Run **Test 404** and then **Restore forecast**. The page displays the returned status and the JSON on successful calls.
+- **weather.html** and **weather-then.html** preserve the two original plain JavaScript experiments. The observations and explanations are in **Writeup.md**.
 
-## React Compiler
+## Editing the code
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+In a source checkout, use a current Node.js LTS version compatible with Vite 8 and run the following from the directory containing package.json.
 
-## Expanding the Oxlint configuration
+```sh
+npm ci --include=optional
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The preview at the local URL printed by Vite updates as the source changes. To test and regenerate the standalone HTML, run these commands.
+
+```sh
+npm run lint
+npm test
+npm run build
+```
+
+The build creates START.html and dist/index.html. For static hosting, upload dist. The command-line tests use simulated HTTP responses so they do not spend real API requests. Live API requests need internet access. GitHub requests use public data without a token. Weather data is provided by [Open-Meteo](https://open-meteo.com/). The bundled production code uses React, React DOM and Scheduler under the MIT license. See React-LICENSE.txt.
