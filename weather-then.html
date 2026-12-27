@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Using Then</title>
+</head>
+
+<body>
+
+    <h1>Colombo Weather - Then Method</h1>
+    <p id="weather">Loading...</p>
+
+    <script>
+        const url = "https://api.open-meteo.com/v1/forecast?latitude=6.9271&longitude=79.8612&current=temperature_2m";
+
+        fetch(url)
+            .then(response => {
+                console.log("Status", response.status);
+
+                if (!response.ok) {
+                    throw new Error("HTTP " + response.status);
+                }
+
+                return response.json();
+            })
+
+            .then(data => {
+                console.log(data);
+
+                document.getElementById("weather").textContent =
+                    data.current.temperature_2m + " " +
+                    data.current_units.temperature_2m;
+            })
+
+            .catch(error => {
+                console.error(error);
+
+                document.getElementById("weather").textContent =
+                    "Unable to load weather";
+            })
+
+            .finally(() => {
+                console.log("Request completed");
+            });
+    </script>
+
+</body>
+</html>
